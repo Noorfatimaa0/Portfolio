@@ -1,0 +1,26 @@
+[
+  {
+    "level": "Pre-Matric",
+    "institution": "Laureate High School",
+    "year": "2014 - 2017",
+    "details": "Completed foundational schooling with strong academic performance."
+  },
+  {
+    "level": "Matriculation",
+    "institution": "Nishat High Schools",
+    "year": "2018 - 2020",
+    "details": "Developed interest in  science "
+  },
+  {
+    "level": "Intermediate (FSC)",
+    "institution": "Punjab Group of Colleges",
+    "year": "2021 - 2023",
+    "details": "Studied Medical than choose science ."
+  },
+   {
+    "level": "BS (Computer-Science)",
+    "institution": "NFC - IET",
+    "year": "2023 - 2027",
+    "details": "Studied Computer Science, OOP, DSA and foundational programming."
+  }
+]

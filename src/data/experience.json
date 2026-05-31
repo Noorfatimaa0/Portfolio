@@ -1,0 +1,24 @@
+{
+  "skills": [
+    { "name": "MS Office", "level": "Intermediate" },
+    { "name": "Basic Web Development", "level": "HTML, CSS, JS" },
+    { "name": "React", "level": "Basic" },
+    { "name": "Responsive Web Design", "level": ""}
+  
+  ],
+
+  "projects": [
+    {
+      "title": "Personal Portfolio Website",
+      
+      "year": "2025",
+      "summary": "Designed and developed a modern patel theme portfolio using React and Chakra UI."
+    },
+    {
+      "title": "Simple Signup form",
+     
+      "year": "2025",
+      "summary": "Created a basic signup form  using HTML, CSS, and JS"
+    }
+  ]
+}
